@@ -28,6 +28,65 @@
     "rev": 3287300000,
     "rev_est": 3304962672
    }
+  },
+  "EL": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 2.79
+   }
+  },
+  "MMM": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 2.61
+   }
+  },
+  "MOS": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 4.63
+   }
+  },
+  "NUE": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 3.56
+   }
+  },
+  "SW": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 2.27
+   }
+  },
+  "SYY": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 4.07
+   }
+  },
+  "TSLA": {
+   "news": {
+    "first_seen": "2026-12-18T11:56:28.252224-06:00",
+    "headlines": [
+     "Cathie Wood\u2019s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship\u2019s Double-Catch Attempt (Yahoo)",
+     "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier (Yahoo)"
+    ],
+    "kind": "negative",
+    "pct": 3.8
+   }
   }
  }
 }
