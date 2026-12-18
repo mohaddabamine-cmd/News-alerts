@@ -322,7 +322,7 @@ def classify_news(items):
     good, bad = [], []
     for n in items:
         text = f"{n.get('headline', '')}. {n.get('summary', '')}"
-        if any(re.search(p, text, re.I) for p in NEGATIVE_NEWS):
+        if any(re.search(p, n.get("headline", ""), re.I) for p in NEGATIVE_NEWS):  # headline only
             bad.append(n)
         elif any(re.search(p, text, re.I) for p in POSITIVE_NEWS):
             good.append(n)
