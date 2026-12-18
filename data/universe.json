@@ -1,0 +1,1750 @@
+{
+ "built": "2026-12-18T11:37:53.723966-06:00",
+ "companies": {
+  "AAPL": {
+   "name": "Apple Inc.",
+   "revenue": 478833999872,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "ABBV": {
+   "name": "AbbVie",
+   "revenue": 66013999104,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "ABNB": {
+   "name": "Airbnb",
+   "revenue": 13932999680,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "ABT": {
+   "name": "Abbott Laboratories",
+   "revenue": 48228999168,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "ACN": {
+   "name": "Accenture",
+   "revenue": 74183442432,
+   "sector": "Information Technology",
+   "sub_industry": "IT Consulting & Other Services"
+  },
+  "ADBE": {
+   "name": "Adobe Inc.",
+   "revenue": 26641999872,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software"
+  },
+  "ADI": {
+   "name": "Analog Devices",
+   "revenue": 15179046912,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "ADM": {
+   "name": "Archer Daniels Midland",
+   "revenue": 84062003200,
+   "sector": "Consumer Staples",
+   "sub_industry": "Agricultural Products & Services"
+  },
+  "ADP": {
+   "name": "Automatic Data Processing",
+   "revenue": 22262900736,
+   "sector": "Industrials",
+   "sub_industry": "Human Resource & Employment Services"
+  },
+  "AEP": {
+   "name": "American Electric Power",
+   "revenue": 23612000256,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "AMAT": {
+   "name": "Applied Materials",
+   "revenue": 34446000128,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment"
+  },
+  "AMCR": {
+   "name": "Amcor",
+   "revenue": 23889999872,
+   "sector": "Materials",
+   "sub_industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  "AMD": {
+   "name": "Advanced Micro Devices",
+   "revenue": 45435998208,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "AMGN": {
+   "name": "Amgen",
+   "revenue": 38903001088,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "AMP": {
+   "name": "Ameriprise Financial",
+   "revenue": 20137000960,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "AMT": {
+   "name": "American Tower",
+   "revenue": 11009500160,
+   "sector": "Real Estate",
+   "sub_industry": "Telecom Tower REITs"
+  },
+  "AMZN": {
+   "name": "Amazon",
+   "revenue": 797455024128,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Broadline Retail"
+  },
+  "ANET": {
+   "name": "Arista Networks",
+   "revenue": 11890100224,
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment"
+  },
+  "APD": {
+   "name": "Air Products",
+   "revenue": 12990900224,
+   "sector": "Materials",
+   "sub_industry": "Industrial Gases"
+  },
+  "APH": {
+   "name": "Amphenol",
+   "revenue": 33046900736,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components"
+  },
+  "APO": {
+   "name": "Apollo Global Management",
+   "revenue": 30493999104,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "APTV": {
+   "name": "Aptiv",
+   "revenue": 20590000128,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Parts & Equipment"
+  },
+  "AVGO": {
+   "name": "Broadcom",
+   "revenue": 106530996224,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "AXP": {
+   "name": "American Express",
+   "revenue": 72851996672,
+   "sector": "Financials",
+   "sub_industry": "Consumer Finance"
+  },
+  "AZO": {
+   "name": "AutoZone",
+   "revenue": 20671459328,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Retail"
+  },
+  "BA": {
+   "name": "Boeing",
+   "revenue": 94913003520,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "BALL": {
+   "name": "Ball Corporation",
+   "revenue": 15134999552,
+   "sector": "Materials",
+   "sub_industry": "Metal, Glass & Plastic Containers"
+  },
+  "BAX": {
+   "name": "Baxter International",
+   "revenue": 11610999808,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "BBY": {
+   "name": "Best Buy",
+   "revenue": 42765000704,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Computer & Electronics Retail"
+  },
+  "BDX": {
+   "name": "Becton Dickinson",
+   "revenue": 19456999424,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "BG": {
+   "name": "Bunge Global",
+   "revenue": 93468000256,
+   "sector": "Consumer Staples",
+   "sub_industry": "Agricultural Products & Services"
+  },
+  "BIIB": {
+   "name": "Biogen",
+   "revenue": 10297299968,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "BKNG": {
+   "name": "Booking Holdings",
+   "revenue": 28125999104,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "BKR": {
+   "name": "Baker Hughes",
+   "revenue": 28739999744,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Equipment & Services"
+  },
+  "BLK": {
+   "name": "BlackRock",
+   "revenue": 28541999104,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "BMY": {
+   "name": "Bristol Myers Squibb",
+   "revenue": 50033000448,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "BNY": {
+   "name": "BNY Mellon",
+   "revenue": 22001999872,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "BRK.B": {
+   "name": "Berkshire Hathaway",
+   "revenue": 395362009088,
+   "sector": "Financials",
+   "sub_industry": "Multi-Sector Holdings"
+  },
+  "BSX": {
+   "name": "Boston Scientific",
+   "revenue": 21070000128,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "BX": {
+   "name": "Blackstone Inc.",
+   "revenue": 15467870208,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "CAH": {
+   "name": "Cardinal Health",
+   "revenue": 257752006656,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Distributors"
+  },
+  "CARR": {
+   "name": "Carrier Global",
+   "revenue": 22791999488,
+   "sector": "Industrials",
+   "sub_industry": "Building Products"
+  },
+  "CASY": {
+   "name": "Casey's",
+   "revenue": 20045322240,
+   "sector": "Consumer Staples",
+   "sub_industry": "Food Retail"
+  },
+  "CAT": {
+   "name": "Caterpillar Inc.",
+   "revenue": 77772996608,
+   "sector": "Industrials",
+   "sub_industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  "CBRE": {
+   "name": "CBRE Group",
+   "revenue": 45006999552,
+   "sector": "Real Estate",
+   "sub_industry": "Real Estate Services"
+  },
+  "CCL": {
+   "name": "Carnival Corporation",
+   "revenue": 27593000960,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "CDW": {
+   "name": "CDW Corporation",
+   "revenue": 24517500928,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Distributors"
+  },
+  "CEG": {
+   "name": "Constellation Energy",
+   "revenue": 34250000384,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "CHRW": {
+   "name": "C.H. Robinson",
+   "revenue": 18217725952,
+   "sector": "Industrials",
+   "sub_industry": "Air Freight & Logistics"
+  },
+  "CHTR": {
+   "name": "Charter Communications",
+   "revenue": 55645999104,
+   "sector": "Communication Services",
+   "sub_industry": "Cable & Satellite"
+  },
+  "CI": {
+   "name": "Cigna",
+   "revenue": 286316986368,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Services"
+  },
+  "CL": {
+   "name": "Colgate-Palmolive",
+   "revenue": 21284999168,
+   "sector": "Consumer Staples",
+   "sub_industry": "Household Products"
+  },
+  "CMCSA": {
+   "name": "Comcast",
+   "revenue": 123005001728,
+   "sector": "Communication Services",
+   "sub_industry": "Cable & Satellite"
+  },
+  "CMG": {
+   "name": "Chipotle Mexican Grill",
+   "revenue": 12713477120,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Restaurants"
+  },
+  "CMI": {
+   "name": "Cummins",
+   "revenue": 35828998144,
+   "sector": "Industrials",
+   "sub_industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  "CNC": {
+   "name": "Centene Corporation",
+   "revenue": 180409008128,
+   "sector": "Health Care",
+   "sub_industry": "Managed Health Care"
+  },
+  "COF": {
+   "name": "Capital One",
+   "revenue": 48893001728,
+   "sector": "Financials",
+   "sub_industry": "Consumer Finance"
+  },
+  "COP": {
+   "name": "ConocoPhillips",
+   "revenue": 68965998592,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "COR": {
+   "name": "Cencora",
+   "revenue": 337397284864,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Distributors"
+  },
+  "COST": {
+   "name": "Costco",
+   "revenue": 311614013440,
+   "sector": "Consumer Staples",
+   "sub_industry": "Consumer Staples Merchandise Retail"
+  },
+  "CRH": {
+   "name": "CRH plc",
+   "revenue": 38959001600,
+   "sector": "Materials",
+   "sub_industry": "Construction Materials"
+  },
+  "CRM": {
+   "name": "Salesforce",
+   "revenue": 45309001728,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software"
+  },
+  "CSCO": {
+   "name": "Cisco",
+   "revenue": 66958999552,
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment"
+  },
+  "CSX": {
+   "name": "CSX Corporation",
+   "revenue": 14942000128,
+   "sector": "Industrials",
+   "sub_industry": "Rail Transportation"
+  },
+  "CTAS": {
+   "name": "Cintas",
+   "revenue": 11560620032,
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services"
+  },
+  "CTSH": {
+   "name": "Cognizant",
+   "revenue": 21891000320,
+   "sector": "Information Technology",
+   "sub_industry": "IT Consulting & Other Services"
+  },
+  "CVNA": {
+   "name": "Carvana",
+   "revenue": 27451000832,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Retail"
+  },
+  "CVS": {
+   "name": "CVS Health",
+   "revenue": 418157985792,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Services"
+  },
+  "CVX": {
+   "name": "Chevron Corporation",
+   "revenue": 227179003904,
+   "sector": "Energy",
+   "sub_industry": "Integrated Oil & Gas"
+  },
+  "D": {
+   "name": "Dominion Energy",
+   "revenue": 19209000960,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "DAL": {
+   "name": "Delta Air Lines",
+   "revenue": 71799996416,
+   "sector": "Industrials",
+   "sub_industry": "Passenger Airlines"
+  },
+  "DASH": {
+   "name": "DoorDash",
+   "revenue": 17061000192,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Specialized Consumer Services"
+  },
+  "DE": {
+   "name": "Deere & Company",
+   "revenue": 47703998464,
+   "sector": "Industrials",
+   "sub_industry": "Agricultural & Farm Machinery"
+  },
+  "DELL": {
+   "name": "Dell Technologies",
+   "revenue": 179129008128,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "DG": {
+   "name": "Dollar General",
+   "revenue": 44121079808,
+   "sector": "Consumer Staples",
+   "sub_industry": "Consumer Staples Merchandise Retail"
+  },
+  "DGX": {
+   "name": "Quest Diagnostics",
+   "revenue": 11841000448,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Services"
+  },
+  "DHI": {
+   "name": "D. R. Horton",
+   "revenue": 33043400704,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Homebuilding"
+  },
+  "DHR": {
+   "name": "Danaher Corporation",
+   "revenue": 25607999488,
+   "sector": "Health Care",
+   "sub_industry": "Life Sciences Tools & Services"
+  },
+  "DIS": {
+   "name": "Walt Disney Company (The)",
+   "revenue": 102343999488,
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment"
+  },
+  "DLTR": {
+   "name": "Dollar Tree",
+   "revenue": 20396099584,
+   "sector": "Consumer Staples",
+   "sub_industry": "Consumer Staples Merchandise Retail"
+  },
+  "DOW": {
+   "name": "Dow Inc.",
+   "revenue": 42612998144,
+   "sector": "Materials",
+   "sub_industry": "Commodity Chemicals"
+  },
+  "DRI": {
+   "name": "Darden Restaurants",
+   "revenue": 13366500352,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Restaurants"
+  },
+  "DTE": {
+   "name": "DTE Energy",
+   "revenue": 16664999936,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "DUK": {
+   "name": "Duke Energy",
+   "revenue": 33365000192,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "DVA": {
+   "name": "DaVita",
+   "revenue": 14167544832,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Services"
+  },
+  "DVN": {
+   "name": "Devon Energy",
+   "revenue": 22112000000,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "EBAY": {
+   "name": "eBay Inc.",
+   "revenue": 12394000384,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Broadline Retail"
+  },
+  "ECHO": {
+   "name": "EchoStar",
+   "revenue": 12167277568,
+   "sector": "Communication Services",
+   "sub_industry": "Wireless Telecommunication Services"
+  },
+  "ECL": {
+   "name": "Ecolab",
+   "revenue": 17372299264,
+   "sector": "Materials",
+   "sub_industry": "Specialty Chemicals"
+  },
+  "ED": {
+   "name": "Consolidated Edison",
+   "revenue": 18072000512,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "EIX": {
+   "name": "Edison International",
+   "revenue": 18559000576,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "EL": {
+   "name": "Est\u00e9e Lauder Companies (The)",
+   "revenue": 15283000320,
+   "sector": "Consumer Staples",
+   "sub_industry": "Personal Care Products"
+  },
+  "ELV": {
+   "name": "Elevance Health",
+   "revenue": 201832005632,
+   "sector": "Health Care",
+   "sub_industry": "Managed Health Care"
+  },
+  "EME": {
+   "name": "Emcor",
+   "revenue": 19837765632,
+   "sector": "Industrials",
+   "sub_industry": "Construction & Engineering"
+  },
+  "EMR": {
+   "name": "Emerson Electric",
+   "revenue": 18982000640,
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment"
+  },
+  "EOG": {
+   "name": "EOG Resources",
+   "revenue": 29173999616,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "EQIX": {
+   "name": "Equinix",
+   "revenue": 10147000320,
+   "sector": "Real Estate",
+   "sub_industry": "Data Center REITs"
+  },
+  "ES": {
+   "name": "Eversource Energy",
+   "revenue": 13756639232,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "ETN": {
+   "name": "Eaton Corporation",
+   "revenue": 31984001024,
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment"
+  },
+  "ETR": {
+   "name": "Entergy",
+   "revenue": 14035376128,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "EXC": {
+   "name": "Exelon",
+   "revenue": 25940000768,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "EXE": {
+   "name": "Expand Energy",
+   "revenue": 12949999616,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "EXPD": {
+   "name": "Expeditors International",
+   "revenue": 13248900096,
+   "sector": "Industrials",
+   "sub_industry": "Air Freight & Logistics"
+  },
+  "EXPE": {
+   "name": "Expedia Group",
+   "revenue": 16225999872,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "F": {
+   "name": "Ford Motor Company",
+   "revenue": 186965000192,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers"
+  },
+  "FANG": {
+   "name": "Diamondback Energy",
+   "revenue": 17661999104,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "FCX": {
+   "name": "Freeport-McMoRan",
+   "revenue": 26442000384,
+   "sector": "Materials",
+   "sub_industry": "Copper"
+  },
+  "FDX": {
+   "name": "FedEx",
+   "revenue": 94720000000,
+   "sector": "Industrials",
+   "sub_industry": "Air Freight & Logistics"
+  },
+  "FE": {
+   "name": "FirstEnergy",
+   "revenue": 16044999680,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "FERG": {
+   "name": "Ferguson Enterprises",
+   "revenue": 32227201024,
+   "sector": "Industrials",
+   "sub_industry": "Trading Companies & Distributors"
+  },
+  "FIS": {
+   "name": "Fidelity National Information Services",
+   "revenue": 12938000384,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  },
+  "FIX": {
+   "name": "Comfort Systems USA",
+   "revenue": 12543356928,
+   "sector": "Industrials",
+   "sub_industry": "Construction & Engineering"
+  },
+  "FLEX": {
+   "name": "Flex Ltd.",
+   "revenue": 30954000384,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services"
+  },
+  "FOX": {
+   "name": "Fox Corporation (Class B)",
+   "revenue": 17959000064,
+   "sector": "Communication Services",
+   "sub_industry": "Broadcasting"
+  },
+  "FOXA": {
+   "name": "Fox Corporation (Class A)",
+   "revenue": 17959000064,
+   "sector": "Communication Services",
+   "sub_industry": "Broadcasting"
+  },
+  "GD": {
+   "name": "General Dynamics",
+   "revenue": 56519999488,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "GE": {
+   "name": "GE Aerospace",
+   "revenue": 52576002048,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "GEHC": {
+   "name": "GE HealthCare",
+   "revenue": 21636999168,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "GEV": {
+   "name": "GE Vernova",
+   "revenue": 44039999488,
+   "sector": "Industrials",
+   "sub_industry": "Heavy Electrical Equipment"
+  },
+  "GILD": {
+   "name": "Gilead Sciences",
+   "revenue": 30987999232,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "GIS": {
+   "name": "General Mills",
+   "revenue": 18095699968,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "GLW": {
+   "name": "Corning Inc.",
+   "revenue": 17718999040,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components"
+  },
+  "GM": {
+   "name": "General Motors",
+   "revenue": 186952007680,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers"
+  },
+  "GOOG": {
+   "name": "Alphabet Inc. (Class C)",
+   "revenue": 471097999360,
+   "sector": "Communication Services",
+   "sub_industry": "Interactive Media & Services"
+  },
+  "GOOGL": {
+   "name": "Alphabet Inc. (Class A)",
+   "revenue": 471097999360,
+   "sector": "Communication Services",
+   "sub_industry": "Interactive Media & Services"
+  },
+  "GPC": {
+   "name": "Genuine Parts Company",
+   "revenue": 25332613120,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Distributors"
+  },
+  "GPN": {
+   "name": "Global Payments",
+   "revenue": 11493521408,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  },
+  "GS": {
+   "name": "Goldman Sachs",
+   "revenue": 71036002304,
+   "sector": "Financials",
+   "sub_industry": "Investment Banking & Brokerage"
+  },
+  "GWW": {
+   "name": "W. W. Grainger",
+   "revenue": 19369000960,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Machinery & Supplies & Components"
+  },
+  "HAL": {
+   "name": "Halliburton",
+   "revenue": 22475999232,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Equipment & Services"
+  },
+  "HCA": {
+   "name": "HCA Healthcare",
+   "revenue": 78701002752,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Facilities"
+  },
+  "HD": {
+   "name": "Home Depot (The)",
+   "revenue": 171222007808,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Home Improvement Retail"
+  },
+  "HII": {
+   "name": "Huntington Ingalls Industries",
+   "revenue": 13530000384,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "HON": {
+   "name": "Honeywell Technologies",
+   "revenue": 37743001600,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Conglomerates"
+  },
+  "HONA": {
+   "name": "Honeywell Aerospace",
+   "revenue": 18026000384,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "HPE": {
+   "name": "Hewlett Packard Enterprise",
+   "revenue": 46739001344,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "HPQ": {
+   "name": "HP Inc.",
+   "revenue": 60527001600,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "HRL": {
+   "name": "Hormel Foods",
+   "revenue": 12063194112,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "HSIC": {
+   "name": "Henry Schein",
+   "revenue": 13733999616,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Distributors"
+  },
+  "HSY": {
+   "name": "Hershey Company (The)",
+   "revenue": 12258003968,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "HUM": {
+   "name": "Humana",
+   "revenue": 154185007104,
+   "sector": "Health Care",
+   "sub_industry": "Managed Health Care"
+  },
+  "IBM": {
+   "name": "IBM",
+   "revenue": 69868003328,
+   "sector": "Information Technology",
+   "sub_industry": "IT Consulting & Other Services"
+  },
+  "ICE": {
+   "name": "Intercontinental Exchange",
+   "revenue": 10912000000,
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data"
+  },
+  "IFF": {
+   "name": "International Flavors & Fragrances",
+   "revenue": 10853999616,
+   "sector": "Materials",
+   "sub_industry": "Specialty Chemicals"
+  },
+  "INTC": {
+   "name": "Intel",
+   "revenue": 59891998720,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "INTU": {
+   "name": "Intuit",
+   "revenue": 21916999680,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software"
+  },
+  "IP": {
+   "name": "International Paper",
+   "revenue": 24177999872,
+   "sector": "Materials",
+   "sub_industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  "IQV": {
+   "name": "IQVIA",
+   "revenue": 17311000576,
+   "sector": "Health Care",
+   "sub_industry": "Life Sciences Tools & Services"
+  },
+  "ISRG": {
+   "name": "Intuitive Surgical",
+   "revenue": 11578000384,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "ITW": {
+   "name": "Illinois Tool Works",
+   "revenue": 16645999616,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Machinery & Supplies & Components"
+  },
+  "J": {
+   "name": "Jacobs Solutions",
+   "revenue": 15776850944,
+   "sector": "Industrials",
+   "sub_industry": "Construction & Engineering"
+  },
+  "JBHT": {
+   "name": "J.B. Hunt",
+   "revenue": 13325219840,
+   "sector": "Industrials",
+   "sub_industry": "Cargo Ground Transportation"
+  },
+  "JBL": {
+   "name": "Jabil",
+   "revenue": 35953999872,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services"
+  },
+  "JCI": {
+   "name": "Johnson Controls",
+   "revenue": 25666000896,
+   "sector": "Industrials",
+   "sub_industry": "Building Products"
+  },
+  "JNJ": {
+   "name": "Johnson & Johnson",
+   "revenue": 99334995968,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "KDP": {
+   "name": "Keurig Dr Pepper",
+   "revenue": 23128000512,
+   "sector": "Consumer Staples",
+   "sub_industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  "KHC": {
+   "name": "Kraft Heinz",
+   "revenue": 24778000384,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "KKR": {
+   "name": "KKR & Co.",
+   "revenue": 23821225984,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "KLAC": {
+   "name": "KLA Corporation",
+   "revenue": 14505794560,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment"
+  },
+  "KMB": {
+   "name": "Kimberly-Clark",
+   "revenue": 16565999616,
+   "sector": "Consumer Staples",
+   "sub_industry": "Household Products"
+  },
+  "KMI": {
+   "name": "Kinder Morgan",
+   "revenue": 18343999488,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Storage & Transportation"
+  },
+  "KO": {
+   "name": "Coca-Cola Company (The)",
+   "revenue": 51053998080,
+   "sector": "Consumer Staples",
+   "sub_industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  "KR": {
+   "name": "Kroger",
+   "revenue": 150340993024,
+   "sector": "Consumer Staples",
+   "sub_industry": "Food Retail"
+  },
+  "LDOS": {
+   "name": "Leidos",
+   "revenue": 17795000320,
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services"
+  },
+  "LEN": {
+   "name": "Lennar",
+   "revenue": 30251612160,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Homebuilding"
+  },
+  "LH": {
+   "name": "Labcorp",
+   "revenue": 14594499584,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Services"
+  },
+  "LHX": {
+   "name": "L3Harris",
+   "revenue": 23332999168,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "LIN": {
+   "name": "Linde plc",
+   "revenue": 36238000128,
+   "sector": "Materials",
+   "sub_industry": "Industrial Gases"
+  },
+  "LLY": {
+   "name": "Lilly (Eli)",
+   "revenue": 86461997056,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "LMT": {
+   "name": "Lockheed Martin",
+   "revenue": 79116001280,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "LOW": {
+   "name": "Lowe's",
+   "revenue": 92374999040,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Home Improvement Retail"
+  },
+  "LRCX": {
+   "name": "Lam Research",
+   "revenue": 26127935488,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment"
+  },
+  "LULU": {
+   "name": "Lululemon Athletica",
+   "revenue": 10871429120,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Apparel, Accessories & Luxury Goods"
+  },
+  "LUV": {
+   "name": "Southwest Airlines",
+   "revenue": 31545999360,
+   "sector": "Industrials",
+   "sub_industry": "Passenger Airlines"
+  },
+  "LVS": {
+   "name": "Las Vegas Sands",
+   "revenue": 13603999744,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Casinos & Gaming"
+  },
+  "LYB": {
+   "name": "LyondellBasell",
+   "revenue": 31964000256,
+   "sector": "Materials",
+   "sub_industry": "Specialty Chemicals"
+  },
+  "LYV": {
+   "name": "Live Nation Entertainment",
+   "revenue": 27878426624,
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment"
+  },
+  "MA": {
+   "name": "Mastercard",
+   "revenue": 36288000000,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  },
+  "MCD": {
+   "name": "McDonald's",
+   "revenue": 27782000640,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Restaurants"
+  },
+  "MCK": {
+   "name": "McKesson",
+   "revenue": 418790014976,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Distributors"
+  },
+  "MDLZ": {
+   "name": "Mondelez International",
+   "revenue": 39898001408,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "MDT": {
+   "name": "Medtronic",
+   "revenue": 37944999936,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "META": {
+   "name": "Meta Platforms",
+   "revenue": 241605001216,
+   "sector": "Communication Services",
+   "sub_industry": "Interactive Media & Services"
+  },
+  "MGM": {
+   "name": "MGM Resorts",
+   "revenue": 17722869760,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Casinos & Gaming"
+  },
+  "MMM": {
+   "name": "3M",
+   "revenue": 25247000576,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Conglomerates"
+  },
+  "MOS": {
+   "name": "Mosaic Company (The)",
+   "revenue": 11896399872,
+   "sector": "Materials",
+   "sub_industry": "Fertilizers & Agricultural Chemicals"
+  },
+  "MPC": {
+   "name": "Marathon Petroleum",
+   "revenue": 175398993920,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Refining & Marketing"
+  },
+  "MRK": {
+   "name": "Merck & Co.",
+   "revenue": 67377999872,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "MRVL": {
+   "name": "Marvell Technology",
+   "revenue": 10531000320,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "MS": {
+   "name": "Morgan Stanley",
+   "revenue": 79794003968,
+   "sector": "Financials",
+   "sub_industry": "Investment Banking & Brokerage"
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "revenue": 346444988416,
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software"
+  },
+  "MSI": {
+   "name": "Motorola Solutions",
+   "revenue": 12602999808,
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment"
+  },
+  "MU": {
+   "name": "Micron Technology",
+   "revenue": 133188001792,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "NCLH": {
+   "name": "Norwegian Cruise Line Holdings",
+   "revenue": 10162927616,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "NEE": {
+   "name": "NextEra Energy",
+   "revenue": 28824999936,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "NEM": {
+   "name": "Newmont",
+   "revenue": 26606000128,
+   "sector": "Materials",
+   "sub_industry": "Gold"
+  },
+  "NFLX": {
+   "name": "Netflix",
+   "revenue": 49734631424,
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment"
+  },
+  "NKE": {
+   "name": "Nike, Inc.",
+   "revenue": 45890998272,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Apparel, Accessories & Luxury Goods"
+  },
+  "NOC": {
+   "name": "Northrop Grumman",
+   "revenue": 43591000064,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "NOW": {
+   "name": "ServiceNow",
+   "revenue": 15431000064,
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software"
+  },
+  "NRG": {
+   "name": "NRG Energy",
+   "revenue": 34956001280,
+   "sector": "Utilities",
+   "sub_industry": "Independent Power Producers & Energy Traders"
+  },
+  "NSC": {
+   "name": "Norfolk Southern",
+   "revenue": 12963000320,
+   "sector": "Industrials",
+   "sub_industry": "Rail Transportation"
+  },
+  "NUE": {
+   "name": "Nucor",
+   "revenue": 38828998656,
+   "sector": "Materials",
+   "sub_industry": "Steel"
+  },
+  "NVDA": {
+   "name": "Nvidia",
+   "revenue": 361808003072,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "NXPI": {
+   "name": "NXP Semiconductors",
+   "revenue": 13797999616,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "OKE": {
+   "name": "Oneok",
+   "revenue": 43186999296,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Storage & Transportation"
+  },
+  "OMC": {
+   "name": "Omnicom Group",
+   "revenue": 24757000192,
+   "sector": "Communication Services",
+   "sub_industry": "Advertising"
+  },
+  "ORCL": {
+   "name": "Oracle Corporation",
+   "revenue": 77808001024,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software"
+  },
+  "ORLY": {
+   "name": "O'Reilly Automotive",
+   "revenue": 18988156928,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Retail"
+  },
+  "OTIS": {
+   "name": "Otis Worldwide",
+   "revenue": 15134999552,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Machinery & Supplies & Components"
+  },
+  "OXY": {
+   "name": "Occidental Petroleum",
+   "revenue": 24974000128,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production"
+  },
+  "PANW": {
+   "name": "Palo Alto Networks",
+   "revenue": 12451000320,
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software"
+  },
+  "PCAR": {
+   "name": "Paccar",
+   "revenue": 29080500224,
+   "sector": "Industrials",
+   "sub_industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  "PCG": {
+   "name": "PG&E Corporation",
+   "revenue": 25774999552,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "PEG": {
+   "name": "Public Service Enterprise Group",
+   "revenue": 12337000448,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "PEP": {
+   "name": "PepsiCo",
+   "revenue": 98241003520,
+   "sector": "Consumer Staples",
+   "sub_industry": "Soft Drinks & Non-alcoholic Beverages"
+  },
+  "PFE": {
+   "name": "Pfizer",
+   "revenue": 63623999488,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "PG": {
+   "name": "Procter & Gamble",
+   "revenue": 87921999872,
+   "sector": "Consumer Staples",
+   "sub_industry": "Personal Care Products"
+  },
+  "PH": {
+   "name": "Parker Hannifin",
+   "revenue": 22407000064,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Machinery & Supplies & Components"
+  },
+  "PHM": {
+   "name": "PulteGroup",
+   "revenue": 15976123392,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Homebuilding"
+  },
+  "PPG": {
+   "name": "PPG Industries",
+   "revenue": 16691999744,
+   "sector": "Materials",
+   "sub_industry": "Specialty Chemicals"
+  },
+  "PSX": {
+   "name": "Phillips 66",
+   "revenue": 168192000000,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Refining & Marketing"
+  },
+  "PWR": {
+   "name": "Quanta Services",
+   "revenue": 37288607744,
+   "sector": "Industrials",
+   "sub_industry": "Construction & Engineering"
+  },
+  "PYPL": {
+   "name": "PayPal",
+   "revenue": 34294999040,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  },
+  "QCOM": {
+   "name": "Qualcomm",
+   "revenue": 43120001024,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "RCL": {
+   "name": "Royal Caribbean Group",
+   "revenue": 19135000576,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines"
+  },
+  "REGN": {
+   "name": "Regeneron Pharmaceuticals",
+   "revenue": 16896199680,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "RJF": {
+   "name": "Raymond James Financial",
+   "revenue": 15808000000,
+   "sector": "Financials",
+   "sub_industry": "Investment Banking & Brokerage"
+  },
+  "RKT": {
+   "name": "Rocket Companies",
+   "revenue": 11832000512,
+   "sector": "Financials",
+   "sub_industry": "Commercial & Residential Mortgage Finance"
+  },
+  "ROST": {
+   "name": "Ross Stores",
+   "revenue": 25166804992,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Apparel Retail"
+  },
+  "RSG": {
+   "name": "Republic Services",
+   "revenue": 17237999616,
+   "sector": "Industrials",
+   "sub_industry": "Environmental & Facilities Services"
+  },
+  "RTX": {
+   "name": "RTX Corporation",
+   "revenue": 95986999296,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "SBUX": {
+   "name": "Starbucks",
+   "revenue": 37910601728,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Restaurants"
+  },
+  "SCHW": {
+   "name": "Charles Schwab Corporation",
+   "revenue": 27061000192,
+   "sector": "Financials",
+   "sub_industry": "Investment Banking & Brokerage"
+  },
+  "SHW": {
+   "name": "Sherwin-Williams",
+   "revenue": 24912099328,
+   "sector": "Materials",
+   "sub_industry": "Specialty Chemicals"
+  },
+  "SKYD": {
+   "name": "Skydance",
+   "revenue": 29432999936,
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment"
+  },
+  "SLB": {
+   "name": "Schlumberger",
+   "revenue": 36886999040,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Equipment & Services"
+  },
+  "SMCI": {
+   "name": "Supermicro",
+   "revenue": 53991112704,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "SNDK": {
+   "name": "Sandisk",
+   "revenue": 28970999808,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "SO": {
+   "name": "Southern Company",
+   "revenue": 31199000576,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "SPGI": {
+   "name": "S&P Global",
+   "revenue": 16293000192,
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data"
+  },
+  "SRE": {
+   "name": "Sempra",
+   "revenue": 13592000512,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "STLD": {
+   "name": "Steel Dynamics",
+   "revenue": 22219882496,
+   "sector": "Materials",
+   "sub_industry": "Steel"
+  },
+  "STT": {
+   "name": "State Street Corporation",
+   "revenue": 15495000064,
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks"
+  },
+  "STX": {
+   "name": "Seagate Technology",
+   "revenue": 13799000064,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "SW": {
+   "name": "Smurfit Westrock",
+   "revenue": 31484000256,
+   "sector": "Materials",
+   "sub_industry": "Paper & Plastic Packaging Products & Materials"
+  },
+  "SWK": {
+   "name": "Stanley Black & Decker",
+   "revenue": 15223300096,
+   "sector": "Industrials",
+   "sub_industry": "Industrial Machinery & Supplies & Components"
+  },
+  "SYK": {
+   "name": "Stryker Corporation",
+   "revenue": 26300000256,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment"
+  },
+  "SYY": {
+   "name": "Sysco",
+   "revenue": 85148999680,
+   "sector": "Consumer Staples",
+   "sub_industry": "Food Distributors"
+  },
+  "T": {
+   "name": "AT&T",
+   "revenue": 128852000768,
+   "sector": "Communication Services",
+   "sub_industry": "Integrated Telecommunication Services"
+  },
+  "TDG": {
+   "name": "TransDigm Group",
+   "revenue": 10556999680,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "TEL": {
+   "name": "TE Connectivity",
+   "revenue": 19885000704,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services"
+  },
+  "TGT": {
+   "name": "Target Corporation",
+   "revenue": 109501997056,
+   "sector": "Consumer Staples",
+   "sub_industry": "Consumer Staples Merchandise Retail"
+  },
+  "TJX": {
+   "name": "TJX Companies",
+   "revenue": 63197999104,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Apparel Retail"
+  },
+  "TMO": {
+   "name": "Thermo Fisher Scientific",
+   "revenue": 47351001088,
+   "sector": "Health Care",
+   "sub_industry": "Life Sciences Tools & Services"
+  },
+  "TMUS": {
+   "name": "T-Mobile US",
+   "revenue": 93815996416,
+   "sector": "Communication Services",
+   "sub_industry": "Wireless Telecommunication Services"
+  },
+  "TRGP": {
+   "name": "Targa Resources",
+   "revenue": 18188900352,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Storage & Transportation"
+  },
+  "TSCO": {
+   "name": "Tractor Supply",
+   "revenue": 15942134784,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Other Specialty Retail"
+  },
+  "TSLA": {
+   "name": "Tesla, Inc.",
+   "revenue": 103569997824,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers"
+  },
+  "TSN": {
+   "name": "Tyson Foods",
+   "revenue": 56419000320,
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats"
+  },
+  "TT": {
+   "name": "Trane Technologies",
+   "revenue": 23227099136,
+   "sector": "Industrials",
+   "sub_industry": "Building Products"
+  },
+  "TXN": {
+   "name": "Texas Instruments",
+   "revenue": 20765999104,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors"
+  },
+  "TXT": {
+   "name": "Textron",
+   "revenue": 15448000512,
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense"
+  },
+  "UAL": {
+   "name": "United Airlines Holdings",
+   "revenue": 65552998400,
+   "sector": "Industrials",
+   "sub_industry": "Passenger Airlines"
+  },
+  "UBER": {
+   "name": "Uber",
+   "revenue": 56526000128,
+   "sector": "Industrials",
+   "sub_industry": "Passenger Ground Transportation"
+  },
+  "UHS": {
+   "name": "Universal Health Services",
+   "revenue": 18352594944,
+   "sector": "Health Care",
+   "sub_industry": "Health Care Facilities"
+  },
+  "ULTA": {
+   "name": "Ulta Beauty",
+   "revenue": 13179385856,
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Other Specialty Retail"
+  },
+  "UNH": {
+   "name": "UnitedHealth Group",
+   "revenue": 450059010048,
+   "sector": "Health Care",
+   "sub_industry": "Managed Health Care"
+  },
+  "UNP": {
+   "name": "Union Pacific Corporation",
+   "revenue": 26363000832,
+   "sector": "Industrials",
+   "sub_industry": "Rail Transportation"
+  },
+  "UPS": {
+   "name": "United Parcel Service",
+   "revenue": 91367997440,
+   "sector": "Industrials",
+   "sub_industry": "Air Freight & Logistics"
+  },
+  "URI": {
+   "name": "United Rentals",
+   "revenue": 17496000512,
+   "sector": "Industrials",
+   "sub_industry": "Trading Companies & Distributors"
+  },
+  "V": {
+   "name": "Visa Inc.",
+   "revenue": 45902999552,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  },
+  "VLO": {
+   "name": "Valero Energy",
+   "revenue": 146528993280,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Refining & Marketing"
+  },
+  "VRT": {
+   "name": "Vertiv",
+   "revenue": 13116600320,
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment"
+  },
+  "VRTX": {
+   "name": "Vertex Pharmaceuticals",
+   "revenue": 12951600128,
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology"
+  },
+  "VST": {
+   "name": "Vistra Corp.",
+   "revenue": 20587999232,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "VTRS": {
+   "name": "Viatris",
+   "revenue": 14726899712,
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals"
+  },
+  "VYLR": {
+   "name": "Vylor",
+   "revenue": 17652000768,
+   "sector": "Consumer Staples",
+   "sub_industry": "Agricultural Products & Services"
+  },
+  "VZ": {
+   "name": "Verizon",
+   "revenue": 139386994688,
+   "sector": "Communication Services",
+   "sub_industry": "Integrated Telecommunication Services"
+  },
+  "WAB": {
+   "name": "Wabtec",
+   "revenue": 12213999616,
+   "sector": "Industrials",
+   "sub_industry": "Construction Machinery & Heavy Transportation Equipment"
+  },
+  "WDAY": {
+   "name": "Workday, Inc.",
+   "revenue": 10428999680,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software"
+  },
+  "WDC": {
+   "name": "Western Digital",
+   "revenue": 14481999872,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals"
+  },
+  "WEC": {
+   "name": "WEC Energy Group",
+   "revenue": 10323999744,
+   "sector": "Utilities",
+   "sub_industry": "Electric Utilities"
+  },
+  "WELL": {
+   "name": "Welltower",
+   "revenue": 13793300480,
+   "sector": "Real Estate",
+   "sub_industry": "Health Care REITs"
+  },
+  "WM": {
+   "name": "Waste Management",
+   "revenue": 26069999616,
+   "sector": "Industrials",
+   "sub_industry": "Environmental & Facilities Services"
+  },
+  "WMB": {
+   "name": "Williams Companies",
+   "revenue": 12677000192,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Storage & Transportation"
+  },
+  "WMT": {
+   "name": "Walmart",
+   "revenue": 745178988544,
+   "sector": "Consumer Staples",
+   "sub_industry": "Consumer Staples Merchandise Retail"
+  },
+  "XEL": {
+   "name": "Xcel Energy",
+   "revenue": 14872999936,
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities"
+  },
+  "XOM": {
+   "name": "ExxonMobil",
+   "revenue": 388231987200,
+   "sector": "Energy",
+   "sub_industry": "Integrated Oil & Gas"
+  },
+  "XYZ": {
+   "name": "Block, Inc.",
+   "revenue": 25646370816,
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services"
+  }
+ },
+ "dropped": {
+  "industry": 38,
+  "no_data": 1,
+  "revenue": 174
+ }
+}
