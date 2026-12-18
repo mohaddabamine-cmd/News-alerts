@@ -7,3 +7,5 @@ time_ct,symbol,trigger,call,price,stop,summary
 2026-12-18 11:56,SW,news,SKIP,38.44,,"Up 2.3% on 3.4x volume, news: none"
 2026-12-18 11:56,SYY,news,SKIP,78.94,,"Up 4.1% on 4.7x volume, news: none"
 2026-12-18 11:56,TSLA,news,SKIP,390.37,,"Up 3.8% on 3.1x volume, news: negative - Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt (Yahoo)"
+2026-12-18 12:31,CCL,earnings,SKIP,31.43,30.81,"Beat earnings, revenue +0% vs estimate, guidance not out yet, up 7.1%."
+2026-12-18 12:31,ANET,news,SKIP,227.12,,"Up 3.4% on 3.2x volume, news: none"

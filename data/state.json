@@ -8,7 +8,16 @@
   "08:15"
  ],
  "triggers": {
+  "ANET": {
+   "news": {
+    "first_seen": "2026-12-18T12:31:37.323314-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 3.37
+   }
+  },
   "CCL": {
+   "done": true,
    "earnings": {
     "eps": 0.24,
     "eps_est": 0.224,
