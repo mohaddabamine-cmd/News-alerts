@@ -50,6 +50,7 @@ VOLUME_MULT = 2.0                 # volume vs normal for this time of day
 MARKET_SKIP_PCT = -1.0            # skip everything if S&P (SPY) is down this much
 STOP_LOSS_PCT = 2.0               # suggested stop loss below entry
 ENTRY_WINDOW_MIN = 30             # keep checking a trigger this long after it appears
+STALE_AFTER = {"bmo": (9, 0), "amc": (16, 30)}  # Central: ignore news first seen after this
 BIG_BANKS = [                     # upgrades that count
     "JP Morgan", "JPMorgan", "Goldman Sachs", "Morgan Stanley",
     "Bank of America", "BofA", "Citigroup", "Citi", "Wells Fargo",
@@ -419,13 +420,19 @@ def run_check():
 
     # 1. Earnings that came out
     for sym, e in earnings_today(universe, day).items():
-        state["triggers"].setdefault(sym, {}).setdefault("earnings", {"first_seen": t.isoformat(), **e})
+        trig = state["triggers"].setdefault(sym, {})
+        if "earnings" not in trig:
+            trig["earnings"] = {"first_seen": t.isoformat(), **e}
+            cutoff = STALE_AFTER.get(e.get("hour"))
+            if cutoff and (t.hour, t.minute) >= cutoff:
+                trig["done"] = trig["stale"] = True   # old news: don't alert
 
     # 2. Big-bank upgrades (a couple of scans per morning)
     for hhmm in UPGRADE_SCANS:
         h, m = map(int, hhmm.split(":"))
         if hhmm not in state["scans_done"] and (t.hour, t.minute) >= (h, m):
-            for sym, u in scan_upgrades(universe, day).items():
+            late = (t.hour * 60 + t.minute) - (h * 60 + m) > 60
+            for sym, u in ({} if late else scan_upgrades(universe, day)).items():
                 state["triggers"].setdefault(sym, {}).setdefault("upgrade", {"first_seen": t.isoformat(), **u})
             state["scans_done"].append(hhmm)
 
