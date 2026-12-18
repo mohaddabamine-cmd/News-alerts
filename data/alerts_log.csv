@@ -10,3 +10,4 @@ time_ct,symbol,trigger,call,price,stop,summary
 2026-12-18 12:31,CCL,earnings,SKIP,31.43,30.81,"Beat earnings, revenue +0% vs estimate, guidance not out yet, up 7.1%."
 2026-12-18 12:31,ANET,news,SKIP,227.12,,"Up 3.4% on 3.2x volume, news: none"
 2026-12-18 13:21,CAH,news,SKIP,269.9,,"Up 2.1% on 3.2x volume, news: none"
+2026-12-18 14:30,GPN,news,SKIP,88.19,,"Up 3.0% on 4.6x volume, news: none"
