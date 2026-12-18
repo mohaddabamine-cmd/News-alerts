@@ -56,7 +56,8 @@ BIG_BANKS = [                     # upgrades that count
     "Bank of America", "BofA", "Citigroup", "Citi", "Wells Fargo",
     "UBS", "Barclays", "Deutsche Bank",
 ]
-ACTIVE_FROM, ACTIVE_TO = 5, 22    # alerts run 5am-10pm Central, weekdays
+ACTIVE_FROM, ACTIVE_TO = 5, 22    # hourly safety-net checks 5am-10pm Central, weekdays
+FAST_WINDOWS = [((5, 30), (9, 30)), ((15, 0), (17, 0))]  # Central: checks every 5 min
 UPGRADE_SCANS = ["06:30", "08:15"]  # Central time; upgrades come out pre-market
 # =====================================================================
 
@@ -407,8 +408,14 @@ def log_alert(row):
 
 def run_check():
     t = now_ct()
+    hourly = os.environ.get("RUN_KIND", "").startswith("2 ")   # the hourly schedule
+    in_fast = any(a <= (t.hour, t.minute) < b for a, b in FAST_WINDOWS)
+    manual = not os.environ.get("RUN_KIND")
     if t.weekday() >= 5 or not (ACTIVE_FROM <= t.hour < ACTIVE_TO):
         print("Outside alert hours, nothing to do.")
+        return
+    if not (manual or hourly or in_fast):
+        print("Between check windows, nothing to do.")
         return
     day = t.astimezone(ET).strftime("%Y-%m-%d")
     state = load_json(STATE_FILE, {})

@@ -2,10 +2,13 @@ name: news-alerts
 
 on:
   schedule:
-    # Every 5 minutes on weekdays. Times here are UTC; the script itself
-    # only acts between 5am and 10pm Central, so daylight saving is handled.
-    - cron: "*/5 10-23 * * 1-5"
-    - cron: "*/5 0-4 * * 2-6"
+    # Times are UTC, padded for daylight saving; the script checks Central time.
+    # Every 5 min around earnings releases (5:30-9:30am and 3-5pm Central):
+    - cron: "*/5 10-15 * * 1-5"
+    - cron: "*/5 20-22 * * 1-5"
+    # Hourly safety net, 5am-10pm Central (starts with "2 " - the script relies on that):
+    - cron: "2 10-23 * * 1-5"
+    - cron: "2 0-4 * * 2-6"
   workflow_dispatch:
     inputs:
       mode:
@@ -39,6 +42,7 @@ jobs:
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_KIND: ${{ github.event.schedule }}
         run: python alerts.py ${{ github.event.inputs.mode || 'check' }}
 
       - name: Save state and log
