@@ -8,5 +8,16 @@
   "06:30",
   "08:15"
  ],
- "triggers": {}
+ "triggers": {
+  "MSFT": {
+   "news": {
+    "first_seen": "2026-12-21T10:37:55.612365-06:00",
+    "headlines": [
+     "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players (Yahoo)"
+    ],
+    "kind": "positive",
+    "pct": 2.57
+   }
+  }
+ }
 }
