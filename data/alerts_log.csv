@@ -13,3 +13,4 @@ time_ct,symbol,trigger,call,price,stop,summary
 2026-12-18 14:30,GPN,news,SKIP,88.19,,"Up 3.0% on 4.6x volume, news: none"
 2026-12-18 16:45,FLEX,news,SKIP,89.78,,"Up 1.1% on 4.2x volume, news: none"
 2026-12-21 10:37,MSFT,news,NEWS MOVE,464.38,455.09,"Good news (news), up 2.6%."
+2026-12-21 17:50,UNP,news,SKIP,285.79,,"Up 1.1% on 4.4x volume, news: none"

@@ -18,6 +18,14 @@
     "kind": "positive",
     "pct": 2.57
    }
+  },
+  "UNP": {
+   "news": {
+    "first_seen": "2026-12-21T17:50:17.766411-06:00",
+    "headlines": [],
+    "kind": "none",
+    "pct": 1.11
+   }
   }
  }
 }
