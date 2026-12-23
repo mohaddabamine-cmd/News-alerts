@@ -3,19 +3,7 @@
   "month": "2026-12",
   "week": "2026-W52"
  },
- "day": "2026-12-22",
- "scans_done": [
-  "06:30",
-  "08:15"
- ],
- "triggers": {
-  "EXE": {
-   "news": {
-    "first_seen": "2026-12-22T16:31:25.093636-06:00",
-    "headlines": [],
-    "kind": "none",
-    "pct": 1.98
-   }
-  }
- }
+ "day": "2026-12-23",
+ "scans_done": [],
+ "triggers": {}
 }
