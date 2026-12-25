@@ -4,6 +4,8 @@
   "week": "2026-W52"
  },
  "day": "2026-12-25",
- "scans_done": [],
+ "scans_done": [
+  "06:30"
+ ],
  "triggers": {}
 }
