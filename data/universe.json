@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T11:37:53.723966-06:00",
+ "built": "2026-12-25T11:41:32.147523-06:00",
  "companies": {
   "AAPL": {
    "name": "Apple Inc.",
@@ -27,7 +27,7 @@
   },
   "ACN": {
    "name": "Accenture",
-   "revenue": 74183442432,
+   "revenue": 74877714432,
    "sector": "Information Technology",
    "sub_industry": "IT Consulting & Other Services"
   },
@@ -273,7 +273,7 @@
   },
   "CCL": {
    "name": "Carnival Corporation",
-   "revenue": 27593000960,
+   "revenue": 27726000128,
    "sector": "Consumer Discretionary",
    "sub_industry": "Hotels, Resorts & Cruise Lines"
   },
@@ -387,7 +387,7 @@
   },
   "CTAS": {
    "name": "Cintas",
-   "revenue": 11560620032,
+   "revenue": 11826695168,
    "sector": "Industrials",
    "sub_industry": "Diversified Support Services"
   },
@@ -435,7 +435,7 @@
   },
   "DE": {
    "name": "Deere & Company",
-   "revenue": 47703998464,
+   "revenue": 47649001472,
    "sector": "Industrials",
    "sub_industry": "Agricultural & Farm Machinery"
   },
@@ -489,7 +489,7 @@
   },
   "DRI": {
    "name": "Darden Restaurants",
-   "revenue": 13366500352,
+   "revenue": 13551699968,
    "sector": "Consumer Discretionary",
    "sub_industry": "Restaurants"
   },
@@ -915,7 +915,7 @@
   },
   "JBL": {
    "name": "Jabil",
-   "revenue": 35953999872,
+   "revenue": 40194998272,
    "sector": "Information Technology",
    "sub_industry": "Electronic Manufacturing Services"
   },
@@ -1021,6 +1021,12 @@
    "sector": "Industrials",
    "sub_industry": "Aerospace & Defense"
   },
+  "LNG": {
+   "name": "Cheniere Energy",
+   "revenue": 22671998976,
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Storage & Transportation"
+  },
   "LOW": {
    "name": "Lowe's",
    "revenue": 92374999040,
@@ -1111,12 +1117,6 @@
    "sector": "Industrials",
    "sub_industry": "Industrial Conglomerates"
   },
-  "MOS": {
-   "name": "Mosaic Company (The)",
-   "revenue": 11896399872,
-   "sector": "Materials",
-   "sub_industry": "Fertilizers & Agricultural Chemicals"
-  },
   "MPC": {
    "name": "Marathon Petroleum",
    "revenue": 175398993920,
@@ -1155,7 +1155,7 @@
   },
   "MU": {
    "name": "Micron Technology",
-   "revenue": 133188001792,
+   "revenue": 183157997568,
    "sector": "Information Technology",
    "sub_industry": "Semiconductors"
   },
@@ -1185,7 +1185,7 @@
   },
   "NKE": {
    "name": "Nike, Inc.",
-   "revenue": 45890998272,
+   "revenue": 44487000064,
    "sector": "Consumer Discretionary",
    "sub_industry": "Apparel, Accessories & Luxury Goods"
   },
