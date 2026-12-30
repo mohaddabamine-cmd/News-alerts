@@ -24,6 +24,16 @@
     "kind": "none",
     "pct": 3.35
    }
+  },
+  "PANW": {
+   "news": {
+    "first_seen": "2026-12-30T14:42:47.041700-06:00",
+    "headlines": [
+     "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google\u2019s Gemini Code (Yahoo)"
+    ],
+    "kind": "negative",
+    "pct": 3.08
+   }
   }
  }
 }

@@ -17,3 +17,4 @@ time_ct,symbol,trigger,call,price,stop,summary
 2026-12-22 16:31,EXE,news,SKIP,87.6,,"Up 2.0% on 4.1x volume, news: none"
 2026-12-30 08:36,NRG,news,SKIP,111.21,,"Up 3.3% on 3.5x volume, news: none"
 2026-12-30 09:25,ABT,news,SKIP,111.71,,"Up 4.4% on 4.5x volume, news: none"
+2026-12-30 14:42,PANW,news,SKIP,523.36,,"Up 3.1% on 4.0x volume, news: negative - Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code (Yahoo)"
