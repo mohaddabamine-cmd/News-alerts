@@ -3,37 +3,7 @@
   "month": "2026-12",
   "week": "2026-W53"
  },
- "day": "2026-12-30",
- "scans_done": [
-  "06:30",
-  "08:15"
- ],
- "triggers": {
-  "ABT": {
-   "news": {
-    "first_seen": "2026-12-30T09:25:33.321665-06:00",
-    "headlines": [],
-    "kind": "none",
-    "pct": 4.38
-   }
-  },
-  "NRG": {
-   "news": {
-    "first_seen": "2026-12-30T08:36:20.462776-06:00",
-    "headlines": [],
-    "kind": "none",
-    "pct": 3.35
-   }
-  },
-  "PANW": {
-   "news": {
-    "first_seen": "2026-12-30T14:42:47.041700-06:00",
-    "headlines": [
-     "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google\u2019s Gemini Code (Yahoo)"
-    ],
-    "kind": "negative",
-    "pct": 3.08
-   }
-  }
- }
+ "day": "2026-12-31",
+ "scans_done": [],
+ "triggers": {}
 }
