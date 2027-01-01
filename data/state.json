@@ -1,29 +1,9 @@
 {
  "calendar": {
-  "month": "2026-12",
+  "month": "2027-01",
   "week": "2026-W53"
  },
- "day": "2026-12-31",
- "scans_done": [
-  "06:30",
-  "08:15"
- ],
- "triggers": {
-  "CHRW": {
-   "news": {
-    "first_seen": "2026-12-31T08:39:57.564826-06:00",
-    "headlines": [],
-    "kind": "none",
-    "pct": 4.63
-   }
-  },
-  "EOG": {
-   "news": {
-    "first_seen": "2026-12-31T20:53:02.152332-06:00",
-    "headlines": [],
-    "kind": "none",
-    "pct": 1.6
-   }
-  }
- }
+ "day": "2027-01-01",
+ "scans_done": [],
+ "triggers": {}
 }
